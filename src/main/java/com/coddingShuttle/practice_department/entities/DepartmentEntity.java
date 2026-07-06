@@ -10,6 +10,7 @@ import lombok.Setter;
 import javax.annotation.processing.Generated;
 import javax.lang.model.type.UnionType;
 import java.lang.reflect.Type;
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @Entity
@@ -24,6 +25,6 @@ public class DepartmentEntity {
 
     private Boolean isActive;
 
-    private LocalDateTime localDateTime;
+    private LocalDate localDate;
 
 }
